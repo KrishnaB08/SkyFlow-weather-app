@@ -1,0 +1,72 @@
+/* Weather-adaptive theme variables — applied via data-sky-theme on <html> */
+[data-sky-theme='sunny'] {
+  --sky-bg-from: #B9E3FF;
+  --sky-bg-via: #DCEEFF;
+  --sky-bg-to: #EAF6FF;
+  --sky-accent: #FFD54A;
+  --sky-text: #1E293B;
+}
+
+[data-sky-theme='cloudy'] {
+  --sky-bg-from: #94A3B8;
+  --sky-bg-via: #CBD5E1;
+  --sky-bg-to: #E5E7EB;
+  --sky-accent: #FFC107;
+  --sky-text: #1E293B;
+}
+
+[data-sky-theme='rain'] {
+  --sky-bg-from: #1E3A5F;
+  --sky-bg-via: #2D4A6F;
+  --sky-bg-to: #3B5998;
+  --sky-accent: #60A5FA;
+  --sky-text: #F1F5F9;
+}
+
+[data-sky-theme='snow'] {
+  --sky-bg-from: #E2E8F0;
+  --sky-bg-via: #F1F5F9;
+  --sky-bg-to: #F8FAFC;
+  --sky-accent: #93C5FD;
+  --sky-text: #1E293B;
+}
+
+[data-sky-theme='storm'] {
+  --sky-bg-from: #1E293B;
+  --sky-bg-via: #334155;
+  --sky-bg-to: #475569;
+  --sky-accent: #FBBF24;
+  --sky-text: #F8FAFC;
+}
+
+[data-sky-theme='night'] {
+  --sky-bg-from: #0F172A;
+  --sky-bg-via: #141E33; /* softer blue-gray transition */
+  --sky-bg-to: #1E3A5F;
+  --sky-accent: #93C5FD;
+  --sky-text: #F1F5F9;
+}
+
+[data-sky-theme='sunrise'] {
+  --sky-bg-from: #FDBA74;
+  --sky-bg-via: #FDE68A;
+  --sky-bg-to: #B9E3FF;
+  --sky-accent: #FFB703;
+  --sky-text: #1E293B;
+}
+
+[data-sky-theme='sunset'] {
+  --sky-bg-from: #C084FC;
+  --sky-bg-via: #FB923C;
+  --sky-bg-to: #FDE68A;
+  --sky-accent: #FFD54A;
+  --sky-text: #1E293B;
+}
+
+[data-sky-theme='default'] {
+  --sky-bg-from: #B9E3FF;
+  --sky-bg-via: #DCEEFF;
+  --sky-bg-to: #EAF6FF;
+  --sky-accent: #FFD54A;
+  --sky-text: #1E293B;
+}

@@ -1,0 +1,30 @@
+/* Design tokens — 60-30-10 color system */
+:root {
+  --sky-primary: #EAF6FF;
+  --sky-secondary: #DCEEFF;
+  --sky-tertiary: #B9E3FF;
+  --cloud-primary: #F5F7FA;
+  --cloud-secondary: #E5E7EB;
+  --cloud-tertiary: #CBD5E1;
+  --accent-sunny: #FFD54A;
+  --accent-warm: #FFC107;
+  --accent-gold: #FFB703;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  --text-muted: #94A3B8;
+  --text-label: #94A3B8;
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.45);
+  --glass-shadow: 0 8px 32px rgba(30, 41, 59, 0.08);
+  --theme-transition: 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark {
+  --glass-bg: rgba(31, 41, 55, 0.7); /* #1F2937 with transparency for glassmorphism */
+  --glass-border: rgba(255, 255, 255, 0.1); /* Soft border */
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --text-primary: #F8FAFC;
+  --text-secondary: #E2E8F0;
+  --text-muted: #CBD5E1;
+  --text-label: #94A3B8;
+}

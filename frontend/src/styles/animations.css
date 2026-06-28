@@ -1,0 +1,124 @@
+/* Lightweight sky animation keyframes */
+
+@keyframes drift-cloud {
+  0%, 100% { transform: translateX(-5%) translateY(0); }
+  50% { transform: translateX(5%) translateY(-8px); }
+}
+
+@keyframes sun-ray {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+@keyframes rain-fall {
+  0% { transform: translateY(-20px); opacity: 0; }
+  10% { opacity: 0.6; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+
+@keyframes snow-fall {
+  0% { transform: translateY(-10px) translateX(0); opacity: 0; }
+  10% { opacity: 0.8; }
+  100% { transform: translateY(100vh) translateX(20px); opacity: 0; }
+}
+
+@keyframes lightning-flash {
+  0%, 92%, 96%, 100% { opacity: 0; }
+  93%, 95% { opacity: 0.35; }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+@keyframes moon-glow {
+  0%, 100% { box-shadow: 0 0 40px rgba(147, 197, 253, 0.3); }
+  50% { box-shadow: 0 0 60px rgba(147, 197, 253, 0.5); }
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+.animate-drift-cloud { animation: drift-cloud 20s ease-in-out infinite; }
+.animate-drift-cloud-slow { animation: drift-cloud 30s ease-in-out infinite; }
+.animate-sun-ray { animation: sun-ray 4s ease-in-out infinite; }
+.animate-rain { animation: rain-fall 1.2s linear infinite; }
+.animate-snow { animation: snow-fall 4s linear infinite; }
+.animate-lightning { animation: lightning-flash 8s ease-in-out infinite; }
+.animate-twinkle { animation: twinkle 3s ease-in-out infinite; }
+.animate-moon-glow { animation: moon-glow 4s ease-in-out infinite; }
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradient-shift 12s ease infinite;
+}
+
+/* Premium Atmosphere Animations */
+@keyframes sun-glow {
+  0%, 100% { 
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% { 
+    opacity: 0.9;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes sun-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes cloud-slow {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50% { transform: translateX(30px) translateY(-10px); }
+}
+
+@keyframes cloud-fast {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  50% { transform: translateX(-40px) translateY(-15px); }
+}
+
+@keyframes city-light-pulse {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.1); }
+}
+
+@keyframes atmospheric-drift {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  25% { transform: translateX(10px) translateY(-5px); }
+  75% { transform: translateX(-10px) translateY(5px); }
+}
+
+@keyframes landmark-emerge {
+  0% { 
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mist-float {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.5; }
+}
+
+.animate-sun-glow { animation: sun-glow 6s ease-in-out infinite; }
+.animate-sun-spin { animation: sun-spin 60s linear infinite; }
+.animate-cloud-slow { animation: cloud-slow 25s ease-in-out infinite; }
+.animate-cloud-fast { animation: cloud-fast 18s ease-in-out infinite; }
+.animate-city-light-pulse { animation: city-light-pulse 3s ease-in-out infinite; }
+.animate-atmospheric-drift { animation: atmospheric-drift 30s ease-in-out infinite; }
+.animate-landmark-emerge { animation: landmark-emerge 1.5s ease-out forwards; }
+.animate-mist-float { animation: mist-float 8s ease-in-out infinite; }
